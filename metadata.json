@@ -1,0 +1,8 @@
+{
+  "name": "RoyTech Loan CRM",
+  "description": "Mobile-first, professional Loan Lead Management CRM featuring Manager and Agent dashboards, real-time application tracking, document management, WhatsApp sharing, internal notifications, and financial summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
